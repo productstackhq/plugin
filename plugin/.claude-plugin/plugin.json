@@ -1,0 +1,13 @@
+{
+  "name": "productstack",
+  "version": "0.2.0",
+  "description": "Create and update Productstack roadmap cards, ideas, changelog, knowledge base, docs, and OKRs from Claude Code. Sign in once — no token, no setup.",
+  "author": { "name": "Productstack" },
+  "homepage": "https://productstack.io",
+  "mcpServers": {
+    "productstack": {
+      "type": "http",
+      "url": "https://app.productstack.io/api/mcp"
+    }
+  }
+}

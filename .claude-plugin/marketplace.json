@@ -1,0 +1,12 @@
+{
+  "name": "productstack",
+  "owner": { "name": "Productstack", "url": "https://github.com/productstackhq" },
+  "plugins": [
+    {
+      "name": "productstack",
+      "source": "./plugin",
+      "description": "Talk to your Productstack workspace from Claude Code: create and update roadmap cards, ideas, changelog entries, KB articles, docs, and OKRs. Sign in once, no token.",
+      "version": "0.2.0"
+    }
+  ]
+}
