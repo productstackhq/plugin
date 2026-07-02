@@ -5,8 +5,8 @@
     {
       "name": "productstack",
       "source": "./plugin",
-      "description": "Talk to your Productstack workspace from Claude Code: create and update roadmap cards, ideas, changelog entries, KB articles, docs, and OKRs. Sign in once, no token.",
-      "version": "0.2.0"
+      "description": "Talk to your Productstack workspace from Claude Code: create, read, update, and delete roadmap cards, ideas, changelog entries, KB articles, docs, and OKRs. Sign in once, no token.",
+      "version": "0.3.0"
     }
   ]
 }
